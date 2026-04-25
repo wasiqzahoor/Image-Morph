@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- SEO Meta Tags for Image Morph -->
+<title>Image Morph | High-Speed AI Image Converter | NewTech Softs</title>
+
+<meta name="description" content="Transform and convert your images to any format with Image Morph. Fast, secure, and AI-powered image conversion tool developed by NewTech Softs.">
+
+<meta name="keywords" content="Image Morph, Image Converter, format converter, PNG to JPG, WebP to PNG, online image tool, NewTech Softs, free image converter">
+
+<meta name="author" content="NewTech Softs">
+<meta name="robots" content="index, follow">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="/logo.png">
+
+<!-- Open Graph for Social Media Sharing -->
+<meta property="og:title" content="Image Morph - Professional Image Converter">
+<meta property="og:description" content="Need to convert images quickly? Try Image Morph by NewTech Softs for seamless image processing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://imagemorph.newtechsofts.com">
+<meta property="og:image" content="https://imagemorph.newtechsofts.com/static/logo.png">
+
+<!-- Google Schema.org Structure -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Image Morph",
+ "url": "https://imagemorph.newtechsofts.com",
+ "description": "High-performance AI-powered image conversion tool by NewTech Softs.",
+ "applicationCategory": "ImageEditor",
+ "creator": {
+   "@type": "Organization",
+   "name": "NewTech Softs",
+   "url": "https://www.newtechsofts.com"
+ }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating 3D Background Orbs -->
+<div class="bg-scene">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="orb orb-4"></div>
+  <div class="grid-lines"></div>
+</div>
+
+<!-- Nav -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="logo">
+      <div class="logo-icon">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect x="2" y="2" width="11" height="11" rx="3" fill="#FFD700"/>
+          <rect x="15" y="2" width="11" height="11" rx="3" fill="#4FC3F7" opacity="0.8"/>
+          <rect x="2" y="15" width="11" height="11" rx="3" fill="#4FC3F7" opacity="0.8"/>
+          <rect x="15" y="15" width="11" height="11" rx="3" fill="#FFD700" opacity="0.6"/>
+        </svg>
+      </div>
+      <span>Image<span class="logo-pro">Morph</span></span>
+    </div>
+    <div class="nav-links">
+      <a href="#converter">Convert</a>
+      <a href="#features">Features</a>
+      <a href="#formats">Formats</a>
+    </div>
+    <div class="nav-badge">Free Forever</div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero">
+  <div class="hero-tag">⚡ Instant · Private · Unlimited</div>
+  <h1 class="hero-title">
+    Convert Images<br>
+    <span class="gradient-text">Like Magic</span>
+  </h1>
+  <p class="hero-sub">Transform any image to any format — with custom dimensions.<br>No upload limits. No signup. 100% free.</p>
+  <a href="#converter" class="cta-btn">
+    <span>Start Converting</span>
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 9h12M9 3l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Formats</span></div>
+    <div class="stat-div"></div>
+    <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Conversions</span></div>
+    <div class="stat-div"></div>
+    <div class="stat"><span class="stat-num">0s</span><span class="stat-label">Wait Time</span></div>
+  </div>
+</header>
+
+<!-- Converter Tool -->
+<section class="converter-section" id="converter">
+  <div class="converter-card">
+    <div class="card-glow"></div>
+
+    <!-- Drop Zone -->
+    <div class="drop-zone" id="dropZone">
+      <div class="drop-icon">
+        <div class="drop-icon-inner">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+            <path d="M20 8v16M13 14l7-7 7 7" stroke="#4FC3F7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 28c0 2.2 1.8 4 4 4h16c2.2 0 4-1.8 4-4" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="drop-rings">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+        </div>
+      </div>
+      <p class="drop-title">Drop image here</p>
+      <p class="drop-sub">or <label for="fileInput" class="browse-link">browse files</label></p>
+      <p class="drop-hint">PNG, JPG, WEBP, GIF, BMP, TIFF, SVG, ICO, AVIF...</p>
+      <input type="file" id="fileInput" accept="image/*" hidden>
+    </div>
+
+    <!-- File Preview -->
+    <div class="file-preview" id="filePreview" style="display:none;">
+      <div class="preview-img-wrap">
+        <img id="previewImg" src="" alt="Preview">
+        <div class="preview-overlay">
+          <button class="change-btn" id="changeBtn">Change</button>
+        </div>
+      </div>
+      <div class="file-info">
+        <span class="file-name" id="fileName">image.png</span>
+        <span class="file-size" id="fileSize">1.2 MB</span>
+        <button class="delete-btn" id="deleteBtn" title="Remove image">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+            <path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Remove
+        </button>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <!-- Format -->
+      <div class="control-group">
+        <label class="ctrl-label">Target Format</label>
+        <div class="format-grid" id="formatGrid">
+          <button class="fmt-btn active" data-fmt="png">PNG</button>
+          <button class="fmt-btn" data-fmt="jpg">JPG</button>
+          <button class="fmt-btn" data-fmt="webp">WEBP</button>
+          <button class="fmt-btn" data-fmt="ico">ICO</button>
+          <button class="fmt-btn" data-fmt="gif">GIF</button>
+          <button class="fmt-btn" data-fmt="bmp">BMP</button>
+          <button class="fmt-btn" data-fmt="tiff">TIFF</button>
+          <button class="fmt-btn" data-fmt="avif">AVIF</button>
+        </div>
+      </div>
+
+      <!-- Dimensions -->
+      <div class="control-group">
+        <label class="ctrl-label">Custom Dimensions <span class="ctrl-optional">(optional)</span></label>
+        <div class="dim-row">
+          <div class="dim-input-wrap">
+            <span class="dim-label">W</span>
+            <input type="number" id="width" placeholder="e.g. 1920" min="1" max="8000">
+            <span class="dim-unit">px</span>
+          </div>
+          <div class="dim-link">
+            <button class="link-btn" id="linkBtn" title="Lock aspect ratio">
+              <svg width="14" height="20" viewBox="0 0 14 20" fill="none">
+                <path d="M3 8V5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <rect x="1" y="8" width="12" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                <circle cx="7" cy="13" r="1.5" fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
+          <div class="dim-input-wrap">
+            <span class="dim-label">H</span>
+            <input type="number" id="height" placeholder="e.g. 1080" min="1" max="8000">
+            <span class="dim-unit">px</span>
+          </div>
+        </div>
+        <!-- Quick Size Presets -->
+        <div class="preset-row">
+          <span class="preset-label">Quick:</span>
+          <button class="preset-btn" data-w="1920" data-h="1080">1080p</button>
+          <button class="preset-btn" data-w="1280" data-h="720">720p</button>
+          <button class="preset-btn" data-w="256" data-h="256">256×256</button>
+          <button class="preset-btn" data-w="512" data-h="512">512×512</button>
+          <button class="preset-btn" data-w="64" data-h="64">64×64 ICO</button>
+          <button class="preset-btn" data-w="1080" data-h="1080">Square</button>
+        </div>
+      </div>
+
+      <!-- Quality (for jpg/webp) -->
+      <div class="control-group" id="qualityGroup">
+        <label class="ctrl-label">Quality: <span id="qualityVal">90</span>%</label>
+        <input type="range" id="quality" min="10" max="100" value="90" class="quality-slider">
+      </div>
+    </div>
+
+    <!-- Convert Button -->
+    <button class="convert-btn" id="convertBtn">
+      <span class="btn-text">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10a6 6 0 1 1 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 14v-4H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Convert Image
+      </span>
+      <span class="btn-loading" style="display:none;">
+        <span class="spinner"></span>
+        Converting...
+      </span>
+    </button>
+
+    <!-- Status -->
+    <div class="status-bar" id="statusBar" style="display:none;">
+      <div class="status-inner" id="statusInner"></div>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section class="steps-section" id="features">
+  <div class="section-tag">Simple Process</div>
+  <h2 class="section-title">Three Steps to Convert</h2>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-num">01</div>
+      <div class="step-icon">📁</div>
+      <h3>Upload</h3>
+      <p>Drop your image or browse to select. Supports all major formats including PNG, JPG, GIF, TIFF, BMP, SVG & more.</p>
+    </div>
+    <div class="step-arrow">→</div>
+    <div class="step-card">
+      <div class="step-num">02</div>
+      <div class="step-icon">⚙️</div>
+      <h3>Configure</h3>
+      <p>Choose your target format. Optionally set custom width & height or pick a quick preset. Lock aspect ratio easily.</p>
+    </div>
+    <div class="step-arrow">→</div>
+    <div class="step-card">
+      <div class="step-num">03</div>
+      <div class="step-icon">⬇️</div>
+      <h3>Download</h3>
+      <p>Hit Convert and your file downloads instantly. No email, no signup, no watermarks. Pure magic.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Supported Formats -->
+<section class="formats-section" id="formats">
+  <div class="section-tag">Full Support</div>
+  <h2 class="section-title">Every Format You Need</h2>
+  <div class="formats-grid">
+    <div class="fmt-card"><span class="fmt-icon">🖼️</span><strong>PNG</strong><p>Lossless, transparent backgrounds</p></div>
+    <div class="fmt-card"><span class="fmt-icon">📷</span><strong>JPG</strong><p>Small size, great for photos</p></div>
+    <div class="fmt-card"><span class="fmt-icon">🌐</span><strong>WEBP</strong><p>Next-gen web format</p></div>
+    <div class="fmt-card featured"><span class="fmt-icon">🔷</span><strong>ICO</strong><p>Windows icons, favicons</p></div>
+    <div class="fmt-card"><span class="fmt-icon">🎞️</span><strong>GIF</strong><p>Animations & simple graphics</p></div>
+    <div class="fmt-card"><span class="fmt-icon">🖌️</span><strong>BMP</strong><p>Raw bitmap, no compression</p></div>
+    <div class="fmt-card"><span class="fmt-icon">📸</span><strong>TIFF</strong><p>High quality, print-ready</p></div>
+    <div class="fmt-card"><span class="fmt-icon">✨</span><strong>AVIF</strong><p>Ultra-compressed modern format</p></div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="features-section">
+  <div class="features-inner">
+    <div class="feat-text">
+      <div class="section-tag">Why ImageMorph</div>
+      <h2 class="section-title left">Built for Speed,<br>Privacy & Power</h2>
+      <ul class="feat-list">
+        <li><span class="feat-check">✓</span> Your files are processed locally — nothing stored on any server</li>
+        <li><span class="feat-check">✓</span> No file size limits or daily quotas</li>
+        <li><span class="feat-check">✓</span> Aspect ratio lock for perfect proportions</li>
+        <li><span class="feat-check">✓</span> ICO multi-size support for favicons</li>
+        <li><span class="feat-check">✓</span> Quality control for JPG & WEBP</li>
+        <li><span class="feat-check">✓</span> Quick presets: 1080p, 720p, 512×512 and more</li>
+      </ul>
+    </div>
+    <div class="feat-visual">
+      <div class="visual-card vc-1">
+        <span>PNG → WEBP</span>
+        <span class="vc-badge">Saved 68%</span>
+      </div>
+      <div class="visual-card vc-2">
+        <span>PNG → ICO</span>
+        <span class="vc-badge">Multi-size</span>
+      </div>
+      <div class="visual-card vc-3">
+        <span>JPG → AVIF</span>
+        <span class="vc-badge">Next-gen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Left Side: Logo & Description -->
+        <div class="footer-brand">
+            <div class="logo-box">
+                <img src="https://www.newtechsofts.com/assets/logo-DbTpYI1g.png" alt="NewTechSofts" width="40" height="40">
+                <h2>NewTechSofts</h2>
+            </div>
+            <p>This product is proudly developed by <b>NewTechSofts</b>. We are a leading software company dedicated to building innovative digital products that facilitate businesses and individuals globally with cutting-edge technology.</p>
+        </div>
+
+        <!-- Middle: Product Links -->
+        <div class="footer-links">
+            <h3>Product</h3>
+            <ul>
+                <li><a href=""#converter>Convert</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#formats">Formats</a></li>
+            </ul>
+        </div>
+
+        <!-- Right Side: Social Icons -->
+        <div class="footer-social">
+            <h3>Connect with Us</h3>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/company/newtechsofts/"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/newtechsoft"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/newtechsofts"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.newtechsofts.com/"><i class="fas fa-globe"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 <b>ImageMorph</b> | All Rights Reserved.</p>
+        <a href="https://www.newtechsofts.com/" style="color: azure; text-decoration: none;"><p>A Premium Product by <b>NewTechSofts</b></p></a>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
